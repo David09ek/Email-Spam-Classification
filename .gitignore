@@ -1,0 +1,32 @@
+# Virtual Environment
+spam_env/
+venv/
+env/
+.venv
+
+# Large data files
+data/
+glove/
+*.csv
+glove.6B.100d.txt
+
+# Output/Results
+Screenshots/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+
+# Kaggle credentials
+kaggle.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Allow requirements.txt
+!requirements.txt
